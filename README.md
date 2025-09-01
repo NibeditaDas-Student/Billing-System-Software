@@ -3,7 +3,8 @@
 This is a comprehensive desktop-based billing software application developed in Java. It provides a robust solution for managing business operations, including item management, employee registration, and customer records. The application is designed with different user roles, each having specific functionalities.
 
 ---
-
+[GUI.pdf](https://github.com/user-attachments/files/22072324/GUI.pdf)
+---
 ## Features
 
 ### Core Features
@@ -26,7 +27,6 @@ This is a comprehensive desktop-based billing software application developed in 
 
 ### Customer Panel
 * **View Shopping History**: Customers can log in to view a history of their past purchases, including the items bought, date, time, and the employee who handled the transaction.
-[GUI.pdf](https://github.com/user-attachments/files/22072324/GUI.pdf)
 
 ---
 
